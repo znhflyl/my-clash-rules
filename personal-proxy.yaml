@@ -140,3 +140,14 @@ payload:
   - DOMAIN-KEYWORD,instagram
   - DOMAIN-KEYWORD,youtube
   - DOMAIN-KEYWORD,google
+  - DOMAIN-SUFFIX,adobe.com
+  - DOMAIN-SUFFIX,adobelogin.com
+  - DOMAIN-SUFFIX,adobe.io
+  - DOMAIN-SUFFIX,adobecdn.com
+  - DOMAIN-SUFFIX,adobeccstatic.com
+  - DOMAIN-SUFFIX,adobeaemcloud.com
+  - DOMAIN-SUFFIX,behance.net
+  - DOMAIN-SUFFIX,huangguoai.com
+  - DOMAIN-SUFFIX,xvideos.com
+  - DOMAIN-SUFFIX,pornhub.com
+  - DOMAIN-SUFFIX,phncdn.com
